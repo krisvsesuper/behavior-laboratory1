@@ -1,0 +1,16 @@
+
+@media(prefers-reduced-motion:no-preference){
+  .pill,.nav__cta,.request-form button{transition:transform .22s ease,background .22s ease,box-shadow .22s ease}
+  .pill:hover,.nav__cta:hover{transform:translateY(-3px);background:#c9a7eb;box-shadow:0 8px 18px rgba(130,92,170,.18)}
+  .request-form button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(130,92,170,.2)}
+  .advantage-card:hover{box-shadow:0 12px 24px rgba(67,45,87,.12)}
+  .audience-card:hover{transform:translateY(-4px)}
+  .course:hover{box-shadow:0 14px 28px rgba(72,52,94,.12)}
+  .faq-list details{transition:background .25s ease}
+}
+.section.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.section.reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .section.reveal,.course{opacity:1;transform:none}
+}

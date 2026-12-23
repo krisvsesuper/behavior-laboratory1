@@ -1,0 +1,4 @@
+/* Поместите файлы шрифтов в папку /fonts и при необходимости поправьте имена файлов. */
+@font-face{font-family:"Golos Text";src:url("../fonts/GolosText-VF.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/Inter-Variable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{--font-main:"Golos Text",Arial,sans-serif;--font-secondary:"Inter",Arial,sans-serif}

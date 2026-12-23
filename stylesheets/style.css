@@ -1,0 +1,6 @@
+
+body{font-family:var(--font-main);color:#09070b;background:#fdfbfd;font-weight:400}
+.nav{font-size:14px}.nav__links a,.nav__cta,.pill{white-space:nowrap}
+.hero h1{background:linear-gradient(180deg,#49345f 60%,#a18baa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.section>h2{letter-spacing:-.02em}
+.course--scribble:before,.course--heart:before{pointer-events:none}
