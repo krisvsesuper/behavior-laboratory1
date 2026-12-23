@@ -1,125 +1,376 @@
 <!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Behavior Laboratory — образовательный проект о психологии общения, распознавании манипуляций и защите личных границ.">
-  <title>Behavior Laboratory</title>
-  <link rel="stylesheet" href="stylesheets/reset.css">
-  <link rel="stylesheet" href="stylesheets/fonts.css">
-  <link rel="stylesheet" href="stylesheets/layout.css">
-  <link rel="stylesheet" href="stylesheets/animation.css">
-  <link rel="stylesheet" href="stylesheets/style.css">
-  <link rel="stylesheet" href="stylesheets/adaptive.css">
-</head>
-<body>
-  <header class="header" id="top">
-    <nav class="nav" aria-label="Основная навигация">
-      <div class="nav__links">
-        <a href="#about">О проекте</a><a href="#advantages">Преимущества</a><a href="#courses">Курсы</a><a href="#faq">FAQ</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Behavior Laboratory — образовательный проект о психологии общения, распознавании манипуляций и защите личных границ."
+    />
+    <title>Behavior Laboratory</title>
+    <link rel="stylesheet" href="stylesheets/reset.css" />
+    <link rel="stylesheet" href="stylesheets/fonts.css" />
+    <link rel="stylesheet" href="stylesheets/layout.css" />
+    <link rel="stylesheet" href="stylesheets/animation.css" />
+    <link rel="stylesheet" href="stylesheets/style.css" />
+    <link rel="stylesheet" href="stylesheets/adaptive.css" />
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+      (function (m, e, t, r, i, k, a) {
+        m[i] =
+          m[i] ||
+          function () {
+            (m[i].a = m[i].a || []).push(arguments);
+          };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) {
+          if (document.scripts[j].src === r) {
+            return;
+          }
+        }
+        ((k = e.createElement(t)),
+          (a = e.getElementsByTagName(t)[0]),
+          (k.async = 1),
+          (k.src = r),
+          a.parentNode.insertBefore(k, a));
+      })(
+        window,
+        document,
+        "script",
+        "https://mc.yandex.ru/metrika/tag.js?id=115460088",
+        "ym",
+      );
+
+      ym(115460088, "init", {
+        ssr: true,
+        webvisor: true,
+        clickmap: true,
+        ecommerce: "dataLayer",
+        referrer: document.referrer,
+        url: location.href,
+        accurateTrackBounce: true,
+        trackLinks: true,
+      });
+    </script>
+    <noscript
+      ><div>
+        <img
+          src="https://mc.yandex.ru/watch/115460088"
+          style="position: absolute; left: -9999px"
+          alt=""
+        /></div
+    ></noscript>
+    <!-- /Yandex.Metrika counter -->
+  </head>
+  <body>
+    <header class="header" id="top">
+      <nav class="nav" aria-label="Основная навигация">
+        <div class="nav__links">
+          <a href="#about">О проекте</a><a href="#advantages">Преимущества</a
+          ><a href="#courses">Курсы</a><a href="#faq">FAQ</a>
+        </div>
+        <a class="nav__cta" href="#request">Выбрать курс <span>→</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__copy">
+          <h1>Behavior<br />Laboratory</h1>
+          <a class="pill hero__button" href="#about"
+            >Узнать больше <span>→</span></a
+          >
+        </div>
+        <img
+          class="hero__mascot"
+          src="images/mascot.webp"
+          alt="Пушистый сиреневый маскот Behavior Laboratory"
+        />
+      </section>
+
+      <section class="about section" id="about">
+        <h2>О нас</h2>
+        <h3>
+          Мы исследуем не слова. Мы<br class="desktop" />
+          исследуем то, что за ними<br class="desktop" />
+          скрывается.
+        </h3>
+        <p>
+          Behavior Laboratory — образовательный проект<br class="desktop" />
+          о психологии общения, распознавании манипуляций<br class="desktop" />
+          и защите личных границ.
+        </p>
+      </section>
+
+      <section class="advantages section" id="advantages">
+        <h2>Преимущества</h2>
+        <div class="advantage-grid">
+          <article
+            class="advantage-card"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+          >
+            <b>1</b>
+            <h3>Практика<br />вместо теории</h3>
+            <p>
+              Вы не просто читаете про манипуляции, а тренируете навык на
+              реальных примерах. Разбираем диалоги, учимся замечать давление и
+              подбирать спокойные ответы.
+            </p>
+            <span class="advantage-card__hint"
+              >Нажмите, чтобы узнать больше +</span
+            >
+          </article>
+          <article
+            class="advantage-card"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+          >
+            <b>2</b>
+            <h3>Безопасная<br />защита границ</h3>
+            <p>
+              Мы учим отвечать спокойно, без скандалов и чувства вины. Вы
+              освоите фразы и стратегии, которые помогают отстаивать свои
+              решения и сохранять уважительный контакт.
+            </p>
+            <span class="advantage-card__hint"
+              >Нажмите, чтобы узнать больше +</span
+            >
+          </article>
+          <article
+            class="advantage-card"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+          >
+            <b>3</b>
+            <h3>Фокус на<br />бытовой жизни</h3>
+            <p>
+              Разбираем ситуации, которые происходят каждый день: в семье, на
+              работе и в мессенджерах. Навыки можно применять сразу — в обычных
+              разговорах и переписках.
+            </p>
+            <span class="advantage-card__hint"
+              >Нажмите, чтобы узнать больше +</span
+            >
+          </article>
+        </div>
+      </section>
+
+      <section class="audience section">
+        <h2>Для кого BL?</h2>
+        <p class="audience__intro">
+          <span>Курсы подойдут всем</span> людям которые ежедневно сталкиваются
+          с давлением<br class="desktop" />
+          и манипуляциями в семье на работе или в переписках
+        </p>
+        <div class="audience-grid">
+          <article
+            class="audience-card"
+            role="button"
+            tabindex="0"
+            aria-pressed="false"
+          >
+            <img src="images/audience-01.webp" alt="Портрет женщины" /><span
+              class="number"
+              >[ 01 ]</span
+            >
+            <div class="audience-card__text">
+              <h3>Не понимающие, где просьба, а где манипуляция</h3>
+              <p>
+                Люди сталкиваются с психологическим давлением в обычной жизни
+              </p>
+            </div>
+            <span class="audience-card__hint">Нажмите на фото</span>
+          </article>
+          <article
+            class="audience-card"
+            role="button"
+            tabindex="0"
+            aria-pressed="false"
+          >
+            <img src="images/audience-02.webp" alt="Портрет мужчины" /><span
+              class="number"
+              >[ 02 ]</span
+            >
+            <div class="audience-card__text">
+              <h3>Те, кем манипулируют через чувство вины</h3>
+              <p>
+                Люди, которые годами находятся в токсичных отношениях и на грани
+                эмоционального истощения
+              </p>
+            </div>
+            <span class="audience-card__hint">Нажмите на фото</span>
+          </article>
+          <article
+            class="audience-card"
+            role="button"
+            tabindex="0"
+            aria-pressed="false"
+          >
+            <img
+              src="images/audience-03.webp"
+              alt="Портрет молодого человека"
+            /><span class="number">[ 03 ]</span>
+            <div class="audience-card__text">
+              <h3>Знающие теорию, но теряющиеся на практике</h3>
+              <p>
+                Люди уже знакомы с психологическими схемами из блогов и книг, но
+                в реальном общении теряются
+              </p>
+            </div>
+            <span class="audience-card__hint">Нажмите на фото</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="courses section" id="courses">
+        <h2>Курсы</h2>
+        <div class="courses-grid">
+          <article class="course course--wide course--scribble">
+            <h3>Основы распознавания<br />манипуляций</h3>
+            <p>
+              Базовый курс для тех, кто только начинает замечать давление.
+              Учимся видеть скрытые мотивы в обычных фразах в семье, на работе и
+              в переписках
+            </p>
+            <small>20 уроков</small>
+          </article>
+          <article class="course course--tall course--heart">
+            <h3>Защита границ<br />без скандала</h3>
+            <p>
+              Курс для тех, кто боится показаться неудобным. Учимся говорить
+              «нет» спокойно и уверенно, сохраняя отношения
+            </p>
+            <small>18 уроков</small>
+          </article>
+          <article class="course course--top-right">
+            <h3>Бытовая<br />психология для<br />повседневной<br />жизни</h3>
+            <p>
+              Как устроено давление и почему мы соглашаемся на невыгодные
+              условия
+            </p>
+          </article>
+          <article class="course course--bottom-left">
+            <h3>Выход из<br />токсичного<br />общения</h3>
+            <p>
+              Помогаем вернуть контроль над жизнью и перестать жить с чувством
+              вины
+            </p>
+          </article>
+          <article class="course course--bottom-middle">
+            <h3>Цифровая<br />грамотность в<br />общении</h3>
+            <p>
+              Учимся распознавать текстовый газлайтинг, пассивную агрессию и
+              обесценивание
+            </p>
+          </article>
+          <article class="course course--bottom-right">
+            <h3>Распознавание<br />лжи и скрытых<br />мотивов</h3>
+            <p>
+              Для тех, кто хочет понимать, что на самом деле стоит за словами
+              собеседника.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq section" id="faq">
+        <h2>FAQ</h2>
+        <div class="faq-list">
+          <details>
+            <summary>
+              Чем ваши курсы отличаются от обычных книг и блогов по психологии?
+            </summary>
+            <p>
+              Мы делаем упор на практику: разбираем реальные ситуации и
+              тренируем навыки общения, а не только изучаем теорию.
+            </p>
+          </details>
+          <details open>
+            <summary>Нужны ли мне знания психологии, чтобы начать?</summary>
+            <p>
+              Нет. Мы объясняем все простыми словами. Никаких сложных терминов и
+              научных концепций. Вы разбираете реальные бытовые ситуации,
+              которые знакомы каждому.
+            </p>
+          </details>
+          <details>
+            <summary>Что значит «распознавать маски и скрытые мотивы»?</summary>
+            <p>
+              Это значит замечать несоответствия между словами, действиями и
+              контекстом общения, не делая поспешных выводов.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Это безопасно? Будут ли меня осуждать или заставлять скандалить?
+            </summary>
+            <p>
+              Да. Мы делаем акцент на спокойном общении, уважении к себе и
+              личным границам. Конфликтовать или раскрывать личные истории не
+              обязательно.
+            </p>
+          </details>
+          <details>
+            <summary>Как проходит обучение? Это видео или текст?</summary>
+            <p>
+              Формат и материалы зависят от выбранного курса. Подробности можно
+              уточнить при заявке.
+            </p>
+          </details>
+          <details>
+            <summary>Если у меня не получится, есть ли поддержка?</summary>
+            <p>
+              Вы сможете обратиться за поддержкой по вопросам обучения и
+              выполнения практических заданий.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="request section" id="request">
+        <h2>Оставить заявку на курс</h2>
+        <form class="request-form">
+          <label class="visually-hidden" for="name">Имя</label>
+          <input id="name" name="name" type="text" placeholder="Имя" required />
+          <label class="visually-hidden" for="phone">Номер</label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            placeholder="Номер"
+            required
+          />
+          <label class="consent"
+            ><input type="checkbox" required /><span
+              >Я согласен на обработку персональных данных и<br />
+              согласен с Политикой обработки персональных<br />
+              данных</span
+            ></label
+          >
+          <button type="submit">Отправить заявку <span>→</span></button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <nav>
+          <a href="#about">О проекте</a><a href="#advantages">Преимущества</a
+          ><a href="#courses">Курсы</a><a href="#faq">FAQ</a
+          ><a href="#request">Контакты</a>
+        </nav>
+        <div class="footer__contacts">
+          <p>Дзен</p>
+          <p>Telegram</p>
+          <p>+7 800 53 53</p>
+        </div>
       </div>
-      <a class="nav__cta" href="#request">Выбрать курс <span>→</span></a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero__copy">
-        <h1>Behavior<br>Laboratory</h1>
-        <a class="pill hero__button" href="#about">Узнать больше <span>→</span></a>
-      </div>
-      <img class="hero__mascot" src="images/mascot.webp" alt="Пушистый сиреневый маскот Behavior Laboratory">
-    </section>
-
-    <section class="about section" id="about">
-      <h2>О нас</h2>
-      <h3>Мы исследуем не слова. Мы<br class="desktop"> исследуем то, что за ними<br class="desktop"> скрывается.</h3>
-      <p>Behavior Laboratory — образовательный проект<br class="desktop"> о психологии общения, распознавании манипуляций<br class="desktop"> и защите личных границ.</p>
-    </section>
-
-    <section class="advantages section" id="advantages">
-      <h2>Преимущества</h2>
-      <div class="advantage-grid">
-        <article class="advantage-card" role="button" tabindex="0" aria-expanded="false"><b>1</b><h3>Практика<br>вместо теории</h3><p>Вы не просто читаете про манипуляции, а тренируете навык на реальных примерах. Разбираем диалоги, учимся замечать давление и подбирать спокойные ответы.</p><span class="advantage-card__hint">Нажмите, чтобы узнать больше +</span></article>
-        <article class="advantage-card" role="button" tabindex="0" aria-expanded="false"><b>2</b><h3>Безопасная<br>защита границ</h3><p>Мы учим отвечать спокойно, без скандалов и чувства вины. Вы освоите фразы и стратегии, которые помогают отстаивать свои решения и сохранять уважительный контакт.</p><span class="advantage-card__hint">Нажмите, чтобы узнать больше +</span></article>
-        <article class="advantage-card" role="button" tabindex="0" aria-expanded="false"><b>3</b><h3>Фокус на<br>бытовой жизни</h3><p>Разбираем ситуации, которые происходят каждый день: в семье, на работе и в мессенджерах. Навыки можно применять сразу — в обычных разговорах и переписках.</p><span class="advantage-card__hint">Нажмите, чтобы узнать больше +</span></article>
-      </div>
-    </section>
-
-    <section class="audience section">
-      <h2>Для кого BL?</h2>
-      <p class="audience__intro"><span>Курсы подойдут всем</span> людям которые ежедневно сталкиваются с давлением<br class="desktop"> и манипуляциями в семье на работе или в переписках</p>
-      <div class="audience-grid">
-        <article class="audience-card" role="button" tabindex="0" aria-pressed="false"><img src="images/audience-01.webp" alt="Портрет женщины"><span class="number">[ 01 ]</span><div class="audience-card__text"><h3>Не понимающие, где просьба, а где манипуляция</h3><p>Люди сталкиваются с психологическим давлением в обычной жизни</p></div><span class="audience-card__hint">Нажмите на фото</span></article>
-        <article class="audience-card" role="button" tabindex="0" aria-pressed="false"><img src="images/audience-02.webp" alt="Портрет мужчины"><span class="number">[ 02 ]</span><div class="audience-card__text"><h3>Те, кем манипулируют через чувство вины</h3><p>Люди, которые годами находятся в токсичных отношениях и на грани эмоционального истощения</p></div><span class="audience-card__hint">Нажмите на фото</span></article>
-        <article class="audience-card" role="button" tabindex="0" aria-pressed="false"><img src="images/audience-03.webp" alt="Портрет молодого человека"><span class="number">[ 03 ]</span><div class="audience-card__text"><h3>Знающие теорию, но теряющиеся на практике</h3><p>Люди уже знакомы с психологическими схемами из блогов и книг, но в реальном общении теряются</p></div><span class="audience-card__hint">Нажмите на фото</span></article>
-      </div>
-    </section>
-
-    <section class="courses section" id="courses">
-      <h2>Курсы</h2>
-      <div class="courses-grid">
-        <article class="course course--wide course--scribble">
-          <h3>Основы распознавания<br>манипуляций</h3>
-          <p>Базовый курс для тех, кто только начинает замечать давление. Учимся видеть скрытые мотивы в обычных фразах в семье, на работе и в переписках</p>
-          <small>20 уроков</small>
-        </article>
-        <article class="course course--tall course--heart">
-          <h3>Защита границ<br>без скандала</h3>
-          <p>Курс для тех, кто боится показаться неудобным. Учимся говорить «нет» спокойно и уверенно, сохраняя отношения</p>
-          <small>18 уроков</small>
-        </article>
-        <article class="course course--top-right">
-          <h3>Бытовая<br>психология для<br>повседневной<br>жизни</h3>
-          <p>Как устроено давление и почему мы соглашаемся на невыгодные условия</p>
-        </article>
-        <article class="course course--bottom-left">
-          <h3>Выход из<br>токсичного<br>общения</h3>
-          <p>Помогаем вернуть контроль над жизнью и перестать жить с чувством вины</p>
-        </article>
-        <article class="course course--bottom-middle">
-          <h3>Цифровая<br>грамотность в<br>общении</h3>
-          <p>Учимся распознавать текстовый газлайтинг, пассивную агрессию и обесценивание</p>
-        </article>
-        <article class="course course--bottom-right">
-          <h3>Распознавание<br>лжи и скрытых<br>мотивов</h3>
-          <p>Для тех, кто хочет понимать, что на самом деле стоит за словами собеседника.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="faq section" id="faq">
-      <h2>FAQ</h2>
-      <div class="faq-list">
-        <details><summary>Чем ваши курсы отличаются от обычных книг и блогов по психологии?</summary><p>Мы делаем упор на практику: разбираем реальные ситуации и тренируем навыки общения, а не только изучаем теорию.</p></details>
-        <details open><summary>Нужны ли мне знания психологии, чтобы начать?</summary><p>Нет. Мы объясняем все простыми словами. Никаких сложных терминов и научных концепций. Вы разбираете реальные бытовые ситуации, которые знакомы каждому.</p></details>
-        <details><summary>Что значит «распознавать маски и скрытые мотивы»?</summary><p>Это значит замечать несоответствия между словами, действиями и контекстом общения, не делая поспешных выводов.</p></details>
-        <details><summary>Это безопасно? Будут ли меня осуждать или заставлять скандалить?</summary><p>Да. Мы делаем акцент на спокойном общении, уважении к себе и личным границам. Конфликтовать или раскрывать личные истории не обязательно.</p></details>
-        <details><summary>Как проходит обучение? Это видео или текст?</summary><p>Формат и материалы зависят от выбранного курса. Подробности можно уточнить при заявке.</p></details>
-        <details><summary>Если у меня не получится, есть ли поддержка?</summary><p>Вы сможете обратиться за поддержкой по вопросам обучения и выполнения практических заданий.</p></details>
-      </div>
-    </section>
-
-    <section class="request section" id="request">
-      <h2>Оставить заявку на курс</h2>
-      <form class="request-form">
-        <label class="visually-hidden" for="name">Имя</label>
-        <input id="name" name="name" type="text" placeholder="Имя" required>
-        <label class="visually-hidden" for="phone">Номер</label>
-        <input id="phone" name="phone" type="tel" placeholder="Номер" required>
-        <label class="consent"><input type="checkbox" required><span>Я согласен на обработку персональных данных и<br> согласен с Политикой обработки персональных<br> данных</span></label>
-        <button type="submit">Отправить заявку <span>→</span></button>
-      </form>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer__top">
-      <nav><a href="#about">О проекте</a><a href="#advantages">Преимущества</a><a href="#courses">Курсы</a><a href="#faq">FAQ</a><a href="#request">Контакты</a></nav>
-      <div class="footer__contacts"><p>Дзен</p><p>Telegram</p><p>+7 800 53 53</p></div>
-    </div>
-    <a class="footer__logo" href="#top">Behavior<br>Laboratory</a>
-  </footer>
-  <script src="javascripts/scripts.js"></script>
-</body>
+      <a class="footer__logo" href="#top">Behavior<br />Laboratory</a>
+    </footer>
+    <script src="javascripts/scripts.js"></script>
+  </body>
 </html>
